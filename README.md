@@ -193,4 +193,4 @@ RETURN
 - **Synced Market slicer** across all pages
 ---
 
-momnabutt61@gmail.com  [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
+Email: momnabutt61@gmail.com   LinkedIn: https://www.linkedin.com/in/momna-butt-power-bi-developer/
