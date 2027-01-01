@@ -61,7 +61,8 @@ Management set four targets but had no single place to check them, and no explan
 
 ## 📊 Report pages
 ### 1 · Executive Overview: *"Are we hitting the 4 targets?"*
-![Executive Overview](Screenshots/01_Executive_Overview.png)
+[Executive Overview] <img width="670" height="374" alt="1  Executive Overview" src="https://github.com/user-attachments/assets/7b9d0250-ac51-4e32-a35a-b9b705bcf18a" />
+
 - 6 KPI cards with a **value, a status sentence (▲/▼ vs target) and a context line**, all dynamic DAX
 - Sales by year, and profit margin by year with a 15% target line (two charts, no dual axis)
 - Average annual sales by market vs the $400K target (green/red by status)
@@ -69,7 +70,8 @@ Management set four targets but had no single place to check them, and no explan
 - Profit by customer segment, plus a written **"What this page tells us"** panel
 
 ### 2 · Products & Markets: *"What sells, what earns, where?"*
-![Products & Markets](Screenshots/02_Products_Markets.png)
+[Products & Markets] <img width="670" height="375" alt="2  Products   Markets" src="https://github.com/user-attachments/assets/023a627e-4525-49a4-b9d0-a4654e492c07" />
+
 - **Metric selector** (Sales / Profit / Margin % / Quantity) drives every chart on the page
 - **Small multiples**: trend by market on one shared scale, with a dynamic target line
 - Category › Subcategory **matrix** with margin coloured vs the 15% target
@@ -77,7 +79,8 @@ Management set four targets but had no single place to check them, and no explan
 - Subcategory profit margin vs target
 
 ### 3 · Discounts & Customers: *"What should we change?"*
-![Discounts & Customers](Screenshots/03_Discounts_Customers.png)
+[Discounts & Customers] <img width="670" height="375" alt="3  Discounts   Customers" src="https://github.com/user-attachments/assets/58575677-1e79-4cfa-b029-59945cab879f" />
+
 - 4 discount KPIs, including a **what-if**: margin without discounts above 30%
 - Profit margin by **discount band** (6 bands, from No Discount to Above 50%)
 - **Scatter**: average discount vs margin per country (shows the blanket-discount countries)
@@ -113,7 +116,7 @@ Every step was checked with DAX queries (row counts vs unique keys, zero blank k
 
 ---
 ## 🧩 Data model
-![Data model](Screenshots/04_Data_Model.png)
+![Data model] <img width="693" height="366" alt="Data Model " src="https://github.com/user-attachments/assets/bac2f399-fa27-4390-82b9-f63a4555a587" />
 
 **Star schema:** 1 fact table, 5 dimensions, plus 3 helper tables.
 
