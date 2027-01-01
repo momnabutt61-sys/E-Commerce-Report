@@ -130,7 +130,7 @@ Every step was checked with DAX queries (row counts vs unique keys, zero blank k
 | `Dim_DiscountBand` | Dimension | Discount Band Key | 6 |
 | `Metric Selector` | Disconnected (slicer) | none | 4 |
 | `Top N` | What-if parameter | none | 4 |
-| `Measures_Table` | Measures only | none | 72 measures |
+| `Measures_Table` | Measures only | none | - |
 
 - All relationships are **many-to-one, single direction**
 - Key columns hidden; sort-by columns for Month, Quarter, Discount Band and Metric
