@@ -4,7 +4,7 @@
 > **Sales grew 91% in four years. In 2023, profit fell 12%.**
 > A 3-page Power BI report that tracks a global beauty e-store against its four business targets, shows where profit is made and lost, and recommends what to change.
 
-[Executive Overview] <img width="670" height="374" alt="1  Executive Overview" src="https://github.com/user-attachments/assets/15641a3f-bf51-4fdd-a532-40356b6d01d4" />
+Executive Overview <img width="670" height="374" alt="1  Executive Overview" src="https://github.com/user-attachments/assets/15641a3f-bf51-4fdd-a532-40356b6d01d4" />
 ---
 ## 📌 Table of contents
 1. [The business problem](#-the-business-problem)
