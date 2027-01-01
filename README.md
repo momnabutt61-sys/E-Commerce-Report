@@ -116,7 +116,7 @@ Every step was checked with DAX queries (row counts vs unique keys, zero blank k
 
 ---
 ## 🧩 Data model
-![Data model] <img width="693" height="366" alt="Data Model " src="https://github.com/user-attachments/assets/bac2f399-fa27-4390-82b9-f63a4555a587" />
+<img width="693" height="366" alt="Data Model " src="https://github.com/user-attachments/assets/bac2f399-fa27-4390-82b9-f63a4555a587" />
 
 **Star schema:** 1 fact table, 5 dimensions, plus 3 helper tables.
 
