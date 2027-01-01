@@ -15,7 +15,6 @@ Executive Overview <img width="670" height="374" alt="1  Executive Overview" src
 6. [Data model](#-data-model)
 7. [DAX highlights](#-dax-highlights)
 8. [Design decisions (UI/UX)](#-design-decisions-uiux)
-9. [About me](#-about-me)
 ---
 
 ## 🎯 The business problem
@@ -195,12 +194,4 @@ RETURN
 - **Synced Market slicer** across all pages
 ---
 
-**Tools:** Power BI Desktop · Power Query (M) · DAX ·
-
-## 👩‍💻 About me
-**Momna Sajid**: Power BI Developer & Data Analyst
-- 🏅 Microsoft Certified: **Power BI Data Analyst Associate (PL-300)**
-- 🎓 BBA, Gold Medalist, Namal University
-- 📫 momnabutt61@gmail.com · 🔗 [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
-
-*Open to remote Power BI Developer and Data Analyst roles.*
+📫 momnabutt61@gmail.com · 🔗 [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
