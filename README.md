@@ -36,7 +36,7 @@ Management set four targets but had no single place to check them, and no explan
 
 ---
 
-## 🔍 Key insights
+## Key insights
 1. **Growth without profit.** 2023 sales grew **+23.8%**, but profit fell **−12.2%** and margin dropped from 18.0% to **12.8%**, the first year below target.
 2. **Not only a discount problem.** The weighted average discount stayed flat at **14.2–14.8%** every year, yet even **full-price orders** lost about 5 margin points in 2023, and margin fell in **all 9 profitable subcategories**. This points to rising costs or price cuts.
 3. **Discounts above 30% are pure loss.** They are **21% of sales** and lost **$295,689**, equal to **28% of total profit**. Discounts of 11–20% already fall below target (11.9% margin).
@@ -193,4 +193,4 @@ RETURN
 - **Synced Market slicer** across all pages
 ---
 
-momnabutt61@gmail.com  🔗 [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
+momnabutt61@gmail.com  [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
