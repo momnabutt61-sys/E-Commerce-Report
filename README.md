@@ -1,11 +1,11 @@
-# 💄 Skincare & Beauty E-Store: Sales & Profitability Analysis (Power BI)
+# Skincare & Beauty E-Store: Sales & Profitability Analysis (Power BI)
 
 > **Sales grew 91% in four years. In 2023, profit fell 12%.**
 > A 3-page Power BI report that tracks a global beauty e-store against its four business targets, shows where profit is made and lost, and recommends what to change.
 
 Executive Overview <img width="670" height="374" alt="1  Executive Overview" src="https://github.com/user-attachments/assets/15641a3f-bf51-4fdd-a532-40356b6d01d4" />
 ---
-## 📌 Table of contents
+## Table of contents
 1. [The business problem](#-the-business-problem)
 2. [Key insights](#-key-insights)
 3. [Recommendations](#-recommendations)
@@ -16,16 +16,16 @@ Executive Overview <img width="670" height="374" alt="1  Executive Overview" src
 8. [Design decisions (UI/UX)](#-design-decisions-uiux)
 ---
 
-## 🎯 The business problem
+## The business problem
 A global skincare & beauty e-store sells in **164 countries** across **5 markets**: **51,290 order lines**, **17,415 customers**, **2020–2023**.
 Management set four targets but had no single place to check them, and no explanation of why profit fell while sales kept rising.
 
 | Business target | Result (2020–2023) | Status |
 |---|---|---|
-| Average annual **profit margin ≥ 15%** in every product group | 16.8% overall, but only **3 of 5 categories** meet it, and **2023 fell to 12.8%** | ⚠️ At risk |
-| **20% annual sales growth** | **24.1%** average (22% · 26% · 24%) | ✅ Met |
-| **30% annual growth** for the Corporate segment | **23.8%** average, missed every year | ❌ Missed |
-| **≥ $400K annual sales** in every market | Only **Asia Pacific** on average; **Africa ($122K/yr)** has never reached it | ❌ Missed |
+| Average annual **profit margin ≥ 15%** in every product group | 16.8% overall, but only **3 of 5 categories** meet it, and **2023 fell to 12.8%** | At risk |
+| **20% annual sales growth** | **24.1%** average (22% · 26% · 24%) | Met |
+| **30% annual growth** for the Corporate segment | **23.8%** average, missed every year | Missed |
+| **≥ $400K annual sales** in every market | Only **Asia Pacific** on average; **Africa ($122K/yr)** has never reached it | Missed |
 
 **Who uses this report**
 | Page | Audience | Decision it supports |
@@ -45,7 +45,7 @@ Management set four targets but had no single place to check them, and no explan
 6. **Corporate is the profit engine** (**57%** of profit), but it grows 23.8% a year, short of its 30% target. The top 10 customers in 2023 are all Corporate.
 7. **Europe has the best margin (22.3%)**. Asia Pacific sells the most, but its margin fell to **7.2%** in 2023.
 
-## ✅ Recommendations
+## Recommendations
 | # | Action | Expected impact |
 |---|---|---|
 | 1 | **Stop discounts above 30%**; require approval above 10% | Modelled margin **16.3% → 26.3%** |
@@ -57,7 +57,7 @@ Management set four targets but had no single place to check them, and no explan
 
 ---
 
-## 📊 Report pages
+## Report pages
 ### 1 · Executive Overview: *"Are we hitting the 4 targets?"*
 <img width="670" height="374" alt="1  Executive Overview" src="https://github.com/user-attachments/assets/7b9d0250-ac51-4e32-a35a-b9b705bcf18a" />
 
@@ -87,7 +87,7 @@ Management set four targets but had no single place to check them, and no explan
 - **"What we should do"** recommendations panel
 ---
 
-## 🛠️ How I built it
+## How I built it
 
 ### 1. Power Query: data cleaning
 - **Staging query** (`TBL_E-Commerce`, not loaded) referenced by every table
@@ -113,7 +113,7 @@ Every step was checked with DAX queries (row counts vs unique keys, zero blank k
 `Fact 51,288 rows · Dim_Customer 17,415 · Dim_Product 28,365 · Dim_Geography 3,828 · Sales $6,517,641 · Profit $1,065,426`
 
 ---
-## 🧩 Data model
+## Data model
 <img width="693" height="366" alt="Data Model " src="https://github.com/user-attachments/assets/bac2f399-fa27-4390-82b9-f63a4555a587" />
 
 **Star schema:** 1 fact table, 5 dimensions, plus 3 helper tables.
@@ -136,7 +136,7 @@ Every step was checked with DAX queries (row counts vs unique keys, zero blank k
 - Auto date/time turned off
 ---
 
-## 🧮 DAX highlights
+## DAX highlights
 **Measures organised in display folders**:
 
 | Folder | Measures | Examples |
@@ -183,7 +183,7 @@ RETURN
             & " in " & _yr & " vs " & ( _yr - 1 ) )
 ```
 ---
-## 🎨 Design decisions (UI/UX)
+## Design decisions (UI/UX)
 - **1920 × 1080 canvas**, as the brief requires
 - **Background images designed outside Power BI**: one image instead of dozens of shape, a faster report
 - **Custom theme JSON** with a colour-blind-tested palette
@@ -193,4 +193,4 @@ RETURN
 - **Synced Market slicer** across all pages
 ---
 
-📫 momnabutt61@gmail.com  🔗 [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
+momnabutt61@gmail.com  🔗 [LinkedIn] https://www.linkedin.com/in/momna-butt-power-bi-developer/
