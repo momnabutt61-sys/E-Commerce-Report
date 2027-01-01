@@ -1,4 +1,3 @@
-# E-Commerce-Report
 # 💄 Skincare & Beauty E-Store: Sales & Profitability Analysis (Power BI)
 
 > **Sales grew 91% in four years. In 2023, profit fell 12%.**
