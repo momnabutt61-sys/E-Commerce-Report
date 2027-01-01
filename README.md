@@ -63,6 +63,7 @@ Management set four targets but had no single place to check them, and no explan
 ### 1 · Executive Overview: *"Are we hitting the 4 targets?"*
 [Executive Overview] <img width="670" height="374" alt="1  Executive Overview" src="https://github.com/user-attachments/assets/7b9d0250-ac51-4e32-a35a-b9b705bcf18a" />
 
+
 - 6 KPI cards with a **value, a status sentence (▲/▼ vs target) and a context line**, all dynamic DAX
 - Sales by year, and profit margin by year with a 15% target line (two charts, no dual axis)
 - Average annual sales by market vs the $400K target (green/red by status)
@@ -72,6 +73,7 @@ Management set four targets but had no single place to check them, and no explan
 ### 2 · Products & Markets: *"What sells, what earns, where?"*
 [Products & Markets] <img width="670" height="375" alt="2  Products   Markets" src="https://github.com/user-attachments/assets/023a627e-4525-49a4-b9d0-a4654e492c07" />
 
+
 - **Metric selector** (Sales / Profit / Margin % / Quantity) drives every chart on the page
 - **Small multiples**: trend by market on one shared scale, with a dynamic target line
 - Category › Subcategory **matrix** with margin coloured vs the 15% target
@@ -80,6 +82,7 @@ Management set four targets but had no single place to check them, and no explan
 
 ### 3 · Discounts & Customers: *"What should we change?"*
 [Discounts & Customers] <img width="670" height="375" alt="3  Discounts   Customers" src="https://github.com/user-attachments/assets/58575677-1e79-4cfa-b029-59945cab879f" />
+
 
 - 4 discount KPIs, including a **what-if**: margin without discounts above 30%
 - Profit margin by **discount band** (6 bands, from No Discount to Above 50%)
